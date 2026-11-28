@@ -1,14 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- 싸쓰리 아이콘 (2026-11-28 새로 그림): 워크+허브 브랜드 4색 고리 + 구름 + 체크 배지. 정식 로고가 나오면 바꾼다 -->
-  <rect width="64" height="64" rx="14" fill="#fff"/>
-  <g fill="none" stroke-width="7" stroke-linecap="butt">
-    <path d="M12 33 A20 20 0 0 1 17.86 18.86" stroke="#0072CE"/>
-    <path d="M17.86 18.86 A20 20 0 0 1 32 13" stroke="#00B373"/>
-    <path d="M32 13 A20 20 0 0 1 46.14 18.86" stroke="#FF6A00"/>
-    <path d="M46.14 18.86 A20 20 0 0 1 52 33" stroke="#FFC400"/>
-  </g>
-  <path d="M18 51 H45 A8.5 8.5 0 0 0 46 34 A12 12 0 0 0 24.5 31 A11 11 0 0 0 18 51 Z" fill="#fff" stroke="#17286B" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M25 41 H39 M25 45.5 H34" stroke="#9AA6C8" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="47" cy="47" r="8.5" fill="#0072CE" stroke="#fff" stroke-width="2.5"/>
-  <path d="M43.3 47.2 L45.9 49.7 L50.8 44.6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="SaaSree / App icon 40">
+<g id="Icon / Tile" filter="url(#filter0_d_0_4)">
+<use xlink:href="#stroke0_0_4" fill="white"/>
+<mask id="stroke1_0_4" fill="white">
+<use xlink:href="#stroke0_0_4"/>
+</mask>
+<path d="M11 1.25H33C37.9706 1.25 42 5.27944 42 10.25V32.25C42 37.2206 37.9706 41.25 33 41.25H11C6.02944 41.25 2 37.2206 2 32.25V10.25C2 5.27944 6.02944 1.25 11 1.25Z" stroke-width="2" stroke="#ECEAF2" mask="url(#stroke1_0_4)"/>
+</g>
+<path id="Icon / Rainbow cloud" d="M10 28.75C7 26.25 8 20.25 13 19.25C13.5 13.25 20 10.25 25 12.25C27.5 8.75 34 10.25 34.5 15.75C39 16.25 40 22.75 37 26.25" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint0_linear_0_4)"/>
+<path id="Icon / Receipt" d="M15 21.75H29V34.25L27.25 35.75L25.5 34.25L23.75 35.75L22 34.25L20.25 35.75L18.5 34.25L16.75 35.75L15 34.25V21.75Z" fill="#F5F8FD" stroke-width="0.5" stroke-linejoin="round" stroke="#C7D2E4"/>
+<path id="Icon / Receipt slot" d="M29.5 20.25H14.5C13.6716 20.25 13 20.9216 13 21.75C13 22.5784 13.6716 23.25 14.5 23.25H29.5C30.3284 23.25 31 22.5784 31 21.75C31 20.9216 30.3284 20.25 29.5 20.25Z" fill="#2F7BEA"/>
+<path id="Icon / Line 1" d="M26 25.25H17.5C17.2239 25.25 17 25.4739 17 25.75C17 26.0261 17.2239 26.25 17.5 26.25H26C26.2761 26.25 26.5 26.0261 26.5 25.75C26.5 25.4739 26.2761 25.25 26 25.25Z" fill="#AFC0DA"/>
+<path id="Icon / Line 2" d="M24 27.75H17.5C17.2239 27.75 17 27.9739 17 28.25C17 28.5261 17.2239 28.75 17.5 28.75H24C24.2761 28.75 24.5 28.5261 24.5 28.25C24.5 27.9739 24.2761 27.75 24 27.75Z" fill="#AFC0DA"/>
+<path id="Icon / Line 3" d="M25 30.25H17.5C17.2239 30.25 17 30.4739 17 30.75C17 31.0261 17.2239 31.25 17.5 31.25H25C25.2761 31.25 25.5 31.0261 25.5 30.75C25.5 30.4739 25.2761 30.25 25 30.25Z" fill="#AFC0DA"/>
+<path id="Icon / Check badge" d="M30.5 36.25C33.2614 36.25 35.5 34.0114 35.5 31.25C35.5 28.4886 33.2614 26.25 30.5 26.25C27.7386 26.25 25.5 28.4886 25.5 31.25C25.5 34.0114 27.7386 36.25 30.5 36.25Z" fill="#1E7BEF" stroke="white"/>
+<path id="Icon / Check mark" d="M28.25 31.25L29.875 32.875L32.75 29.75" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+<defs>
+<filter id="filter0_d_0_4" x="0" y="0" width="44" height="44" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="0.75"/>
+<feGaussianBlur stdDeviation="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0705882 0 0 0 0 0.156863 0 0 0 0 0.419608 0 0 0 0.12 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_4" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_4" x1="7.5" y1="21.25" x2="38.5" y2="21.25" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1E8CFF"/>
+<stop offset="0.3" stop-color="#14B8A6"/>
+<stop offset="0.55" stop-color="#FF8A00"/>
+<stop offset="0.8" stop-color="#FFB000"/>
+<stop offset="1" stop-color="#FFD23F"/>
+</linearGradient>
+<path id="stroke0_0_4" d="M33 1.25H11C6.02944 1.25 2 5.27944 2 10.25V32.25C2 37.2206 6.02944 41.25 11 41.25H33C37.9706 41.25 42 37.2206 42 32.25V10.25C42 5.27944 37.9706 1.25 33 1.25Z"/>
+</defs>
 </svg>

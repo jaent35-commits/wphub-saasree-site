@@ -2,11 +2,11 @@
   "app": {
     "id": "saasree",
     "name": "싸쓰리",
-    "version": "0.2.4"
+    "version": "0.2.5"
   },
   "build": {
-    "built_at": "2026-11-28T08:56:04.805Z",
-    "commit": "34cbe70",
+    "built_at": "2026-11-28T09:11:29.684Z",
+    "commit": "d2b84b3",
     "node": "24.22.3",
     "npm": "11.19.1",
     "frameworks": [
