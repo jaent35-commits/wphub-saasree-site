@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1A1D24"/><text x="32" y="42" font-size="26" font-family="sans-serif" font-weight="700" fill="#fff" text-anchor="middle">S3</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 싸쓰리 아이콘 (2026-11-28 새로 그림): 워크+허브 브랜드 4색 고리 + 구름 + 체크 배지. 정식 로고가 나오면 바꾼다 -->
+  <rect width="64" height="64" rx="14" fill="#fff"/>
+  <g fill="none" stroke-width="7" stroke-linecap="butt">
+    <path d="M12 33 A20 20 0 0 1 17.86 18.86" stroke="#0072CE"/>
+    <path d="M17.86 18.86 A20 20 0 0 1 32 13" stroke="#00B373"/>
+    <path d="M32 13 A20 20 0 0 1 46.14 18.86" stroke="#FF6A00"/>
+    <path d="M46.14 18.86 A20 20 0 0 1 52 33" stroke="#FFC400"/>
+  </g>
+  <path d="M18 51 H45 A8.5 8.5 0 0 0 46 34 A12 12 0 0 0 24.5 31 A11 11 0 0 0 18 51 Z" fill="#fff" stroke="#17286B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M25 41 H39 M25 45.5 H34" stroke="#9AA6C8" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="47" cy="47" r="8.5" fill="#0072CE" stroke="#fff" stroke-width="2.5"/>
+  <path d="M43.3 47.2 L45.9 49.7 L50.8 44.6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
