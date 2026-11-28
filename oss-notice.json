@@ -5,8 +5,8 @@
     "version": "0.2.4"
   },
   "build": {
-    "built_at": "2026-11-28T08:48:04.201Z",
-    "commit": "14ee451",
+    "built_at": "2026-11-28T08:56:04.805Z",
+    "commit": "34cbe70",
     "node": "24.22.3",
     "npm": "11.19.1",
     "frameworks": [
